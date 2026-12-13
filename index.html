@@ -3,217 +3,105 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090a0c">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ARHB FLEX</title>
 <style>
-:root{
---bg:#090a0c;--panel:#141519;
---gold:#bba16a;--text:#f5f3ed;
---muted:#929292;--line:#28282a;
-}
+:root{--bg:#080808;--panel:#141414;--gold:#b89a58;--muted:#aaa}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);
-font-family:Arial,sans-serif;padding-bottom:0}
-header{height:75px;display:flex;align-items:center;
-justify-content:space-between;padding:0 5%;
-border-bottom:1px solid var(--line)}
-.logo{font-size:25px;font-weight:900;letter-spacing:2px}
-.logo span{color:var(--gold)}
-.status{font-size:11px;color:var(--gold);letter-spacing:2px}
-.layout{display:flex;min-height:calc(100vh - 75px)}
-aside{width:225px;padding:30px 17px;
-border-left:1px solid var(--line)}
-nav button{
-width:100%;padding:17px 15px;margin-bottom:8px;
-border:0;border-radius:10px;background:transparent;
-color:#aaa;text-align:right;font-size:16px;
-cursor:pointer;transition:.2s
-}
-nav button.active,nav button:hover{
-background:#211e17;color:var(--gold)
-}
-main{flex:1;min-width:0;padding:35px 5%}
-.hero{
-min-height:290px;padding:40px;border-radius:19px;
-border:1px solid #4a402b;
-background:radial-gradient(ellipse at 85% 10%,#292316,#121214 65%);
-display:flex;flex-direction:column;justify-content:center;
-position:relative;overflow:hidden
-}
-.hero:after{content:"ARHB FLEX";position:absolute;
-left:-15px;bottom:0;font-size:90px;font-weight:900;
-color:#ffffff06;direction:ltr;white-space:nowrap}
-.eyebrow{color:var(--gold);letter-spacing:3px;font-size:13px}
-h1{font-size:38px;margin:18px 0}
-.hero p{color:#aaa;line-height:2;margin:0 0 20px}
-.gold-btn{background:var(--gold);color:#111;
-border:0;border-radius:8px;padding:14px 25px;
-font-weight:bold;width:max-content;cursor:pointer}
-.search{width:100%;padding:16px 18px;margin-top:25px;
-background:var(--panel);border:1px solid var(--line);
-border-radius:11px;color:white;font-size:15px;outline:none}
-.section-head{display:flex;align-items:center;
-justify-content:space-between;margin:40px 0 20px}
-.section-head h2{font-size:23px;margin:0}
-.section-head span{font-size:12px;color:var(--gold)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
-.card{background:var(--panel);border:1px solid var(--line);
-border-radius:14px;overflow:hidden;cursor:pointer}
-.card:hover{border-color:var(--gold)}
-.poster{height:175px;display:flex;align-items:center;
-justify-content:center;color:var(--gold);font-size:42px;
-background:linear-gradient(145deg,#292318,#121316)}
-.card h3{font-size:16px;margin:15px}
-.card p{font-size:12px;color:var(--muted);margin:0 15px 16px}
-footer{text-align:center;color:#666;font-size:11px;
-padding:35px;border-top:1px solid var(--line);margin-top:50px}
-.mobile-nav{display:none}
-@media(max-width:700px){
-body{padding-bottom:78px}
-header{height:65px;padding:0 18px}
-.logo{font-size:21px}
-.status{font-size:9px}
-.layout{display:block;min-height:0}
-aside{display:none}
-main{padding:18px 15px}
-.hero{min-height:255px;padding:24px}
-h1{font-size:28px}
-.hero p{font-size:14px}
-.hero:after{font-size:65px}
-.search{margin-top:17px}
-.section-head{margin:30px 0 17px}
-.section-head h2{font-size:20px}
-.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
-.poster{height:135px}
-.card h3{font-size:14px}
-.mobile-nav{
-display:flex;position:fixed;bottom:0;left:0;right:0;
-height:72px;background:#111215;
-border-top:1px solid #38332a;
-justify-content:space-around;align-items:center;
-z-index:99;padding-bottom:env(safe-area-inset-bottom)
-}
-.mobile-nav button{
-border:0;background:transparent;color:#929292;
-font-size:10px;display:flex;flex-direction:column;
-align-items:center;gap:5px;min-width:55px;cursor:pointer
-}
-.mobile-nav .ico{font-size:21px}
-.mobile-nav button.active{color:var(--gold)}
-footer{margin-top:30px}
-}
-@media(min-width:701px) and (max-width:1000px){
-.cards{grid-template-columns:repeat(2,1fr)}
-}
+body{margin:0;background:var(--bg);color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 18px;border-bottom:1px solid #292319;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:bold;letter-spacing:1px;color:var(--gold)}
+.logo span{color:white}
+main{max-width:850px;margin:45px auto;padding:20px}
+h1{font-size:27px;margin-bottom:10px}
+.sub{color:var(--muted);line-height:1.8}
+.login{background:var(--panel);border:1px solid #302819;border-radius:17px;padding:24px;margin-top:28px}
+label{display:block;margin:17px 0 9px;color:#d8c59d;font-size:14px}
+input{width:100%;padding:15px;background:#090909;border:1px solid #39332a;border-radius:9px;color:white;font-size:15px;outline:none}
+input:focus{border-color:var(--gold)}
+button{width:100%;padding:15px;margin-top:22px;background:var(--gold);border:0;border-radius:9px;color:#090909;font-size:16px;font-weight:bold;cursor:pointer}
+.status{margin-top:17px;color:var(--muted);font-size:14px;line-height:1.8}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.category{background:var(--panel);border:1px solid #292319;border-radius:13px;padding:22px 8px;text-align:center;color:var(--gold)}
+.category small{display:block;color:#aaa;margin-top:9px}
+footer{text-align:center;color:#666;padding:35px 10px;font-size:12px}
+@media(max-width:550px){main{margin:20px auto;padding:15px}.categories{grid-template-columns:1fr}h1{font-size:23px}}
 </style>
 </head>
 <body>
 <header>
 <div class="logo">ARHB <span>FLEX</span></div>
-<div class="status">PREMIUM EXPERIENCE</div>
+<div style="color:#aaa;font-size:12px">PREMIUM PLAYER</div>
 </header>
 
-<div class="layout">
-<aside>
-<nav id="sideNav">
-<button class="active" data-page="home">⌂ الرئيسية</button>
-<button data-page="live">◉ مباشر</button>
-<button data-page="movies">▰ الأفلام</button>
-<button data-page="series">▤ المسلسلات</button>
-<button data-page="settings">⚙ الإعدادات</button>
-</nav>
-</aside>
+<main>
+<h1>مرحباً بك في ARHB FLEX</h1>
+<p class="sub">تجربة مشاهدة تجمع محتواك في مكان واحد. أدخل بيانات اشتراكك للبدء.</p>
 
-<main id="content">
-<section class="hero">
-<div class="eyebrow">WELCOME TO ARHB FLEX</div>
-<h1>تجربة مشاهدة مختلفة</h1>
-<p>كل ما تحب مشاهدته، في واجهة واحدة<br>بتصميم يجمع الأناقة والبساطة.</p>
-<button class="gold-btn" data-page="live">ابدأ المشاهدة ←</button>
+<section class="login">
+<h2 style="color:#c5a96b;margin-top:0">تسجيل الدخول</h2>
+<label for="server">رابط السيرفر</label>
+<input id="server" type="url" placeholder="http://example.com:8080" autocomplete="url">
+
+<label for="username">اسم المستخدم</label>
+<input id="username" type="text" placeholder="Username" autocomplete="username">
+
+<label for="password">كلمة المرور</label>
+<input id="password" type="password" placeholder="Password" autocomplete="current-password">
+
+<button id="loginBtn" onclick="login()">دخول إلى المشغّل</button>
+<div class="status" id="status" role="status">بياناتك تُستخدم داخل هذه الصفحة فقط ولا تُحفظ في GitHub.</div>
 </section>
-<input class="search" id="search" placeholder="ابحث عن محتواك المفضل...">
-<div class="section-head">
-<h2>اكتشف المحتوى</h2><span>ARHB COLLECTION</span>
-</div>
-<div class="cards" id="cards">
-<div class="card" data-name="مباشر" data-page="live">
-<div class="poster">◉</div><h3>البث المباشر</h3><p>قنواتك المفضلة</p>
-</div>
-<div class="card" data-name="أفلام" data-page="movies">
-<div class="poster">▰</div><h3>الأفلام</h3><p>عالم من القصص</p>
-</div>
-<div class="card" data-name="مسلسلات" data-page="series">
-<div class="poster">▤</div><h3>المسلسلات</h3><p>حلقات تستحق المشاهدة</p>
-</div>
-</div>
-<footer>ARHB FLEX © 2026 — PREMIUM STREAMING PLAYER</footer>
-</main>
-</div>
 
-<nav class="mobile-nav" id="mobileNav">
-<button class="active" data-page="home"><span class="ico">⌂</span>الرئيسية</button>
-<button data-page="live"><span class="ico">◉</span>مباشر</button>
-<button data-page="movies"><span class="ico">▰</span>أفلام</button>
-<button data-page="series"><span class="ico">▤</span>مسلسلات</button>
-<button data-page="settings"><span class="ico">⚙</span>الإعدادات</button>
-</nav>
+<section class="categories">
+<div class="category">البث المباشر<small>القنوات التلفزيونية</small></div>
+<div class="category">الأفلام<small>مكتبتك السينمائية</small></div>
+<div class="category">المسلسلات<small>حلقاتك المفضلة</small></div>
+</section>
+</main>
+<footer>ARHB FLEX · YOUR ENTERTAINMENT SPACE</footer>
 
 <script>
-const pages={
-home:['الرئيسية','تجربة مشاهدة مختلفة'],
-live:['البث المباشر','قنوات البث الخاصة بك'],
-movies:['الأفلام','مكتبتك السينمائية'],
-series:['المسلسلات','مسلسلاتك المفضلة'],
-settings:['الإعدادات','إعدادات المشغل']
-};
-function navigate(page){
-if(!pages[page])return;
-document.querySelectorAll('[data-page]').forEach(el=>{
-el.classList.toggle('active',el.dataset.page===page);
-});
-const main=document.getElementById('content');
-if(page==='home'){
-main.innerHTML=`
-<section class="hero">
-<div class="eyebrow">WELCOME TO ARHB FLEX</div>
-<h1>تجربة مشاهدة مختلفة</h1>
-<p>كل ما تحب مشاهدته، في واجهة واحدة<br>بتصميم يجمع الأناقة والبساطة.</p>
-<button class="gold-btn" data-page="live">ابدأ المشاهدة ←</button>
-</section>
-<input class="search" id="search" placeholder="ابحث عن محتواك المفضل...">
-<div class="section-head"><h2>اكتشف المحتوى</h2><span>ARHB COLLECTION</span></div>
-<div class="cards" id="cards">
-<div class="card" data-name="مباشر" data-page="live"><div class="poster">◉</div><h3>البث المباشر</h3><p>قنواتك المفضلة</p></div>
-<div class="card" data-name="أفلام" data-page="movies"><div class="poster">▰</div><h3>الأفلام</h3><p>عالم من القصص</p></div>
-<div class="card" data-name="مسلسلات" data-page="series"><div class="poster">▤</div><h3>المسلسلات</h3><p>حلقات تستحق المشاهدة</p></div>
-</div>
-<footer>ARHB FLEX © 2026 — PREMIUM STREAMING PLAYER</footer>`;
-}else{
-main.innerHTML=`
-<section class="hero">
-<div class="eyebrow">ARHB FLEX</div>
-<h1>${pages[page][0]}</h1>
-<p>${pages[page][1]}</p>
-</section>
-<div class="section-head"><h2>${pages[page][0]}</h2><span>ARHB COLLECTION</span></div>
-<p style="color:#999;line-height:2">هذه المساحة جاهزة لإضافة المحتوى وقوائم التشغيل الخاصة بك.</p>
-${page==='settings'?'<p style="color:#aaa">سيتم إضافة إعدادات قوائم التشغيل والمشغل في المرحلة القادمة.</p>':''}
-<footer>ARHB FLEX © 2026</footer>`;
+async function login(){
+ const server=document.getElementById('server').value.trim().replace(/\/+$/,'');
+ const username=document.getElementById('username').value.trim();
+ const password=document.getElementById('password').value;
+ const status=document.getElementById('status');
+ const button=document.getElementById('loginBtn');
+
+ if(!server||!username||!password){
+  status.textContent='يرجى إدخال رابط السيرفر واسم المستخدم وكلمة المرور.';
+  return;
+ }
+ try{
+  const url=new URL(server);
+  if(!['http:','https:'].includes(url.protocol)) throw new Error();
+ }catch(e){
+  status.textContent='رابط السيرفر غير صحيح. تأكد من كتابته بشكل كامل.';
+  return;
+ }
+
+ button.disabled=true;
+ button.textContent='جارٍ التحقق...';
+ status.textContent='جارٍ محاولة الاتصال بالسيرفر...';
+
+ try{
+  const endpoint=server+'/player_api.php?username='+encodeURIComponent(username)+'&password='+encodeURIComponent(password);
+  const response=await fetch(endpoint);
+  if(!response.ok) throw new Error('HTTP '+response.status);
+  const data=await response.json();
+  if(data.user_info && data.user_info.auth===1){
+   status.textContent='تم قبول بيانات الدخول. الخطوة التالية هي تحميل القنوات وتشغيلها.';
+  }else{
+   status.textContent='لم يتم قبول بيانات الدخول. تحقق من بيانات الاشتراك.';
+  }
+ }catch(e){
+  status.textContent='تعذر الاتصال من المتصفح. قد يمنع السيرفر الاتصال الخارجي (CORS) أو يكون الاتصال غير متاح. لم يتم حفظ بياناتك.';
+ }finally{
+  button.disabled=false;
+  button.textContent='دخول إلى المشغّل';
+ }
 }
-}
-document.addEventListener('click',e=>{
-const target=e.target.closest('[data-page]');
-if(target)navigate(target.dataset.page);
-});
-document.addEventListener('input',e=>{
-if(e.target.id==='search'){
-const q=e.target.value.toLowerCase();
-document.querySelectorAll('.card').forEach(card=>{
-card.style.display=card.dataset.name.includes(q)?'':'none';
-});
-}
-});
 </script>
 </body>
 </html>
